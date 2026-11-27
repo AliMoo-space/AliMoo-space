@@ -34,6 +34,12 @@ I'm **Ali Mohamed**, a Flutter Developer from Mansoura, Egypt. I build cross-pla
 
 ## 🚀 Featured Projects
 
+### Primo TV — TV Streaming App (Ongoing)
+Live TV, channels, categories, favourites, search and subscriptions — Flutter, BLoC, GetIt, GoRouter, Dio.
+
+### Islamic Discovery — Islamic Learning App (Ongoing)
+Quran, prayer times, learning, live sessions and chat — Flutter, BLoC, GoRouter, Dio, Firebase.
+
 ### WorkWise — HR & Workforce Management
 Worked on a published HR app: attendance, AI assistant, and workforce management.
 ▶️ [Google Play](https://play.google.com/store/apps/details?id=com.alimohamed.workwise)
@@ -41,20 +47,6 @@ Worked on a published HR app: attendance, AI assistant, and workforce management
 ### Rental Hub
 Production-oriented equipment & item rental app — Flutter, BLoC, GetIt.
 🔗 [AliMoo-space/rental_hub](https://github.com/AliMoo-space/rental_hub)
-
-### Trendora — E-Commerce App
-Modern e-commerce app built with Flutter and Clean Architecture.
-🔗 [AliMoo-space/Trendora](https://github.com/AliMoo-space/Trendora)
-
-### Employee Hub — Attendance App (UI Design)
-High-fidelity UI designs for an employee attendance mobile app.
-🔗 [AliMoo-space/Serv5-Hub-Design](https://github.com/AliMoo-space/Serv5-Hub-Design)
-
-### Primo TV — TV Streaming App (Ongoing)
-Live TV, channels, categories, favourites, search and subscriptions — Flutter, BLoC, GetIt, GoRouter, Dio.
-
-### Islamic Discovery — Islamic Learning App (Ongoing)
-Quran, prayer times, learning, live sessions and chat — Flutter, BLoC, GoRouter, Dio, Firebase.
 
 ## 📊 GitHub Stats
 
