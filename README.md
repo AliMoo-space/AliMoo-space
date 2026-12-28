@@ -13,7 +13,7 @@
 
 ## 👋 About Me
 
-I'm **Ali Mohamed**, a Flutter Developer from Mansoura, Egypt. I build cross-platform mobile apps with clean architecture, BLoC/Cubit, and Firebase/Supabase backends. Currently focused on production Flutter apps and freelance mobile work.
+Ali Mohamed, Flutter mobile app developer based in Mansoura, Egypt. Currently a Flutter Developer at Serv5 with one year of experience building production apps published on Google Play and the App Store, including Discover Islam, Serv5 Hub and Etihad Bus. I build apps with Clean Architecture and BLoC/Cubit, connected to Firebase, Supabase and REST APIs, with clean, scalable code and responsive interfaces. Available for new Flutter projects and improving existing apps for clients in Egypt, the Gulf and worldwide, remotely.
 
 🎓 B.Sc. Computer Science, Kafr El-Sheikh University, 2022–2026
 🌍 Languages: Arabic (Native) · English (Conversational)
@@ -54,7 +54,6 @@ Production-oriented equipment & item rental app — Flutter, BLoC, GetIt.
 
 ![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=AliMoo-space&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AliMoo-space&layout=compact&theme=tokyonight)
-
 </div>
 
 ## 🔥 Contribution Streak
@@ -69,3 +68,4 @@ Production-oriented equipment & item rental app — Flutter, BLoC, GetIt.
 
 - 💼 LinkedIn: https://www.linkedin.com/in/ali-flutter-dev
 - 🐙 GitHub: https://github.com/AliMoo-space
+- 🌐 Portfolio: https://ali-mohamed-portfolio-pi.vercel.app/
