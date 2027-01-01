@@ -34,19 +34,25 @@ Ali Mohamed, Flutter mobile app developer based in Mansoura, Egypt. Currently a 
 
 ## 🚀 Featured Projects
 
-### Primo TV — TV Streaming App (Ongoing)
-Live TV, channels, categories, favourites, search and subscriptions — Flutter, BLoC, GetIt, GoRouter, Dio.
+### Etihad Bus — University Transport Suite
 
-### Islamic Discovery — Islamic Learning App (Ongoing)
-Quran, prayer times, learning, live sessions and chat — Flutter, BLoC, GoRouter, Dio, Firebase.
+Student app, supervisor app and admin dashboard with subscriptions, GPS pickup points, QR scanning, Bluetooth bulk check-in and offline sync.
+
+### Discover Islam — Published Learning App
+
+Published app for learning about Islam step by step, with an AI assistant, Quran, translations, audio and structured lessons.
+
+### AMizan — Offline Finance App
+
+Offline-first expenses and freelance projects app with income and expense tracking, statistics and client projects.
+
+### Serv5 Hub — Employee Management App
+
+Attendance, leaves and team tracking with location check-in and light and dark modes.
 
 ### WorkWise — HR & Workforce Management
-Worked on a published HR app: attendance, AI assistant, and workforce management.
-▶️ [Google Play](https://play.google.com/store/apps/details?id=com.alimohamed.workwise)
 
-### Rental Hub
-Production-oriented equipment & item rental app — Flutter, BLoC, GetIt.
-🔗 [AliMoo-space/rental_hub](https://github.com/AliMoo-space/rental_hub)
+Worked on a published HR app alongside another developer: attendance, AI assistant, and workforce management.
 
 ## 📊 GitHub Stats
 
